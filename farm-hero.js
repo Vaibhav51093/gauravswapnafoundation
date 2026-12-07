@@ -1,0 +1,1 @@
+(()=>{const h=document.querySelector('.farm-hero'),i=h?.querySelector('.farm-hero-image'),c=h?.querySelector('.farm-hero-caption');if(!i)return;const show=()=>{if(!i.naturalWidth)return;i.hidden=false;h.classList.add('has-landscape');if(c)c.hidden=false};i.addEventListener('load',show,{once:true});if(i.complete)show()})();
