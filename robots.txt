@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vaibhav51093.github.io/gauravswapnafoundation/sitemap.xml
